@@ -15,10 +15,18 @@
 
 select,
 input[type="date"] {
-  padding: 6px;
+  padding: 10px 12px; 
+  font-size: 16px;      
+  border-radius: 8px;   
   border: 1px solid #ccc;
-  border-radius: 5px;
+  width: 250px;      
 }
+@media (max-width: 600px) {
+  input[type="date"] {
+    width: 100%;
+  }
+}
+
 
 .time-slots {
   display: flex;
@@ -28,8 +36,10 @@ input[type="date"] {
 }
 
 .slot {
-  padding: 8px 12px;
-  border-radius: 5px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  min-width: 100px;
   border: 1px solid #ccc;
   background: #f1f1f1;
   cursor: pointer;
@@ -42,14 +52,19 @@ input[type="date"] {
 }
 
 .confirm-btn {
-  padding: 10px 20px;
-  background: #007bff;
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px 25px;
+  background: #9caf88;
   border: none;
-  border-radius: 5px;
-  color: white;
+  border-radius: 8px;
+  color: #2b1b0e;
   cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
 }
 
 .confirm-btn:hover {
-  background: #0056b3;
+  background: #ff3b2e;
 }
+

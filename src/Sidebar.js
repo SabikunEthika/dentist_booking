@@ -1,6 +1,7 @@
 import React from "react";
-import "./Sidebar.css";
-import { FaHome, FaTooth, FaUserMd, FaStar, FaPhone, FaUser } from "react-icons/fa";
+import './Sidebar.css';
+
+import { FaHome, FaTooth, FaUserMd, FaStar, FaPhone, FaUser,FaAngleDoubleLeft,FaAngleDoubleRight } from "react-icons/fa";
 
 function Sidebar({ isOpen, toggleSidebar, setPage }) {
     const menuItems = [
@@ -15,7 +16,7 @@ function Sidebar({ isOpen, toggleSidebar, setPage }) {
     return(
         <div className={isOpen? "sidebar expanded":"sidebar collapsed"}>
             <button className="toggle-btn" onClick={toggleSidebar}>
-                {isOpen?"<<<":">>>"}
+                {isOpen? <FaAngleDoubleLeft/>:<FaAngleDoubleRight/>}
                 </button>
                 <ul className="menu">
                     {menuItems.map((item)=>(
